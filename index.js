@@ -26,6 +26,15 @@ websocket.on("request", request => {
         console.log(`Received message ${message.utf8Data}`)
     })
 
+    tick();
+
 })
 
 httpserver.listen(8080, () => console.log("Server listening"))
+
+
+function tick() {
+
+    connection.send(`Message ${Math.random()}`);
+    setTimeout(tick, 1000); // Every 1 second
+}
