@@ -29,7 +29,7 @@ websocket.on("request", request => {
     // Welcome message
     connection.send('Welcome to the Webosocket')
 
-    tick();
+    // tick();
 
 })
 
