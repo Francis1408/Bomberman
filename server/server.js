@@ -26,6 +26,9 @@ websocket.on("request", request => {
         console.log(`Received message ${message.utf8Data}`)
     })
 
+    // Welcome message
+    connection.send('Welcome to the Webosocket')
+
     tick();
 
 })
